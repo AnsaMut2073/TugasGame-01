@@ -9,7 +9,7 @@
 1. **Enemy:**
    - There are two spawn points, the enemies will continue to appear every 3 seconds from their respective spawn points.
    - Have 3 states: Idle, Patrol, Chase, and Attack.
-   - After attacking the player, they will istantly die.
+   - After attacking the player, they will instantly die.
    - Each enemy = HP -10.
 2. **Fighting:**
    - The player has an HP system, default value = 100.
