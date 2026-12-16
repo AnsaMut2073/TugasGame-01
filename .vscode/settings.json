@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "TugasGame-01.sln"
+    "dotnet.defaultSolution": "TugasGame-01.slnx"
 }
